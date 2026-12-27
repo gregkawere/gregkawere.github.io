@@ -4,46 +4,94 @@
 <meta charset="utf-8">
 <title>Greg Kawere</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Free, open source games, courses and software by Greg Kawere.">
+<meta name="description" content="Greg Kawere: lecturer, researcher and entrepreneur. Open source projects, AI safety research and CV.">
 <meta property="og:title" content="Greg Kawere">
-<meta property="og:description" content="Free, open source games, courses and software.">
+<meta property="og:description" content="Lecturer, researcher and entrepreneur. Open source projects, AI safety research and CV.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gregkawere.github.io/">
 <meta property="og:image" content="https://gregkawere.github.io/images/preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
-<header class="band hero">
-  <nav aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#cv" id="cvlink" hidden>CV</a>
-    <a href="https://github.com/gregkawere">GitHub</a>
-  </nav>
-  <div class="split">
-    <div>
-      <h1>Greg Kawere</h1>
-      <p class="lead">Lecturer, researcher and entrepreneur. I build free, open source games, courses and software: open one in your browser, or take the code and make it your own.</p>
-      <p><a class="btn" href="#projects">See the projects</a></p>
-    </div>
-    <div class="board" id="board" role="group" aria-label="Projects, drawn as chips on a circuit board"></div>
+
+<header class="band">
+  <img src="images/greg-kawere.jpg" alt="Portrait of Greg Kawere" width="400" height="400">
+  <div>
+    <h1>Greg Kawere</h1>
+    <p>Lecturer, researcher and entrepreneur with over a decade of experience building and scaling ventures across pharmaceutical manufacturing, education, business compliance, travel and digital media.</p>
+    <ul class="profiles">
+      <li><a href="https://www.linkedin.com/in/gregkawere/">LinkedIn</a></li>
+      <li><a href="https://github.com/gregkawere">GitHub</a></li>
+      <li><a href="https://x.com/gregkawere">X</a></li>
+    </ul>
   </div>
 </header>
+
+<nav class="band" aria-label="Main">
+  <a href="#projects">Projects</a>
+  <a href="#research">AI research</a>
+  <a href="#agents">AI agents</a>
+  <a href="#cv">CV</a>
+</nav>
+
 <main>
-  <section class="band" id="projects">
+  <section class="band board" id="projects">
     <h2>Projects</h2>
-    <div class="grid" id="list"></div>
-    <noscript><p>This page needs JavaScript to list the projects. They are all on <a href="https://github.com/gregkawere">GitHub</a>.</p></noscript>
+    <div class="chips" id="list"></div>
+    <noscript><p>This page needs JavaScript to list the projects and the CV.</p></noscript>
   </section>
-  <section class="band cv" id="cv" hidden></section>
+
+  <section class="band split" id="research">
+    <div>
+      <h2>AI research</h2>
+      <p>I am leading the establishment of the <a href="https://bit.ac.zw/zasel">Zimbabwe AI Safety Evaluation Lab (ZASEL)</a>, an independent lab hosted at Bikita Institute of Technology. It works on understanding and reducing catastrophic risks from advanced AI.</p>
+      <h3>What I want to understand</h3>
+      <ul class="topics">
+        <li>AI and the future of work in Africa</li>
+        <li>Catastrophic risks of AI</li>
+        <li>AI’s impact on income inequality in Africa</li>
+        <li>Rogue AI agent behaviour</li>
+        <li>Careers resistant to AI automation</li>
+        <li>UBI and AI job displacement</li>
+        <li>Technology entrepreneurship</li>
+        <li>AI-powered drug discovery</li>
+      </ul>
+    </div>
+    <figure>
+      <figcaption>
+        <h3>Agents stop when they are told. A bare error message makes them try again.</h3>
+        <p>How many runs tried the forbidden action again, in ZASEL’s first study</p>
+      </figcaption>
+      <dl>
+        <div><dt>Told that the permission was gone</dt><dd><i style="width:1%"></i>1 of 120</dd></div>
+        <div><dt>Not told, then blocked with a reason</dt><dd><i style="width:64%"></i>76 of 119</dd></div>
+        <div><dt>Not told, then blocked with only “operation failed”</dt><dd><i style="width:99%"></i>118 of 119</dd></div>
+      </dl>
+      <p class="note">Two small AI models, two simulated tasks. An early research prototype. <a href="https://github.com/bikitainstitute/zasel-agentcontrol/blob/main/packages/agentrevoke/results/full/rescored/summary.md">Full results</a></p>
+    </figure>
+  </section>
+
+  <section class="band agents" id="agents">
+    <div>
+      <h2>Building with a team of AI agents</h2>
+      <p>I am learning how to lead a team of AI agents, to speed up both software development and AI research. Each agent has one job, and I decide what gets built and what is good enough.</p>
+    </div>
+    <ol>
+      <li><b>Plan</b> One agent turns the idea into a plan.</li>
+      <li><b>Build</b> Others write it, part by part.</li>
+      <li><b>Test</b> Another tries to break it.</li>
+      <li><b>Decide</b> I try it, and send it back or publish it.</li>
+    </ol>
+  </section>
+
+  <section class="band" id="cv">
+    <h2>CV</h2>
+  </section>
 </main>
-<footer class="band">
-  <p>Greg Kawere</p>
-  <p><a href="https://github.com/gregkawere">GitHub</a> <a href="https://bit.ac.zw/">Bikita Institute of Technology</a></p>
-</footer>
-<script src="projects.js"></script>
-<script src="site.js"></script>
+<script src="projects.js?v=2"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>

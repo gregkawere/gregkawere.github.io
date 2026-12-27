@@ -1,53 +1,70 @@
-// Everything that changes on the website is in this file.
+// The projects and the CV on the website are in this file.
+// The other words (the top, AI research, AI agents) are in index.html.
 //
-// TO ADD A PROJECT: copy one block from { to }, paste it at the top of the
-// list, change the words, and put a picture (1200 x 750) in the images folder.
-// Leave out "open" if there is nothing to open yet.
-// Leave out "picture" and it shows as an empty socket: "coming next".
+// TO ADD A PROJECT: copy one block from { to }, paste it where you want it in
+// the list, change the words, and put a picture (960 x 600) in the images folder.
+// "links" are the words people press, and where each one goes. The picture
+// opens the first one.
 
 const PROJECTS = [
   {
-    name: "Jojo’s CPU Adventure",
-    short: "CPU for kids",
-    kind: "Course",
-    text: "Build a computer from first principles, starting with one switch. Twelve chapters later, learners from about age 8 are writing programs for a working 8‑bit CPU.",
-    picture: "images/cpu-for-kids.jpg",
-    alt: "The course map, drawn as a circuit board",
-    open: "https://gregkawere.github.io/cpu-for-kids/",
-    openLabel: "Start the course",
-    code: "https://github.com/gregkawere/cpu-for-kids",
+    name: "BIT Typing Game",
+    text: "Teaches the keyboard from finding F and J to typing full pages, in 50 lessons. Flowers grow on the keys as you practise.",
+    picture: "images/typing-game.jpg",
+    alt: "Flowers growing from the keys of a keyboard",
+    links: {
+      "Play": "https://gregkawere.github.io/bit-typing-game/play/",
+      "Code": "https://github.com/gregkawere/bit-typing-game",
+    },
   },
   {
     name: "Switch On",
-    kind: "Learning game",
-    text: "Teaches people to use a computer, starting with the power button. Learners practise on a pretend Ubuntu computer where nothing can break: 46 short lessons, practical exams and a typing game.",
+    text: "Teaches people to use a computer, starting with the power button, on a pretend one where nothing can break.",
     picture: "images/switch-on.jpg",
     alt: "A desk with a tower, a monitor, a keyboard and a wall socket",
-    open: "https://gregkawere.github.io/switch-on/",
-    openLabel: "Start learning",
-    code: "https://github.com/gregkawere/switch-on",
+    links: {
+      "Play": "https://gregkawere.github.io/switch-on/",
+      "Code": "https://github.com/gregkawere/switch-on",
+    },
+  },
+  {
+    name: "CPU for Kids",
+    text: "Jojo’s CPU Adventure: start with one switch and, twelve chapters later, write programs for a working 8\u2011bit CPU. From about age 8.",
+    picture: "images/cpu-for-kids.jpg",
+    alt: "The first page of the course: build a computer, starting with one switch",
+    links: {
+      "Start": "https://gregkawere.github.io/cpu-for-kids/",
+      "Code": "https://github.com/gregkawere/cpu-for-kids",
+    },
   },
   {
     name: "Bit Beetle",
-    kind: "Arcade game",
-    text: "Steer a beetle around a circuit board, collect every spark and dodge the glitches that hunt you. Works offline and installs like an app. Made for Bikita Institute of Technology.",
+    text: "An arcade game. Steer a beetle around a circuit board, collect every spark and dodge the glitches that hunt you.",
     picture: "images/bit-beetle.jpg",
     alt: "A green beetle in a circuit board maze",
-    open: "https://gregkawere.github.io/bit-beetle/",
-    openLabel: "Play",
-    code: "https://github.com/gregkawere/bit-beetle",
+    links: {
+      "Play": "https://gregkawere.github.io/bit-beetle/",
+      "Code": "https://github.com/gregkawere/bit-beetle",
+    },
   },
   {
     name: "Vhota",
-    kind: "Election software",
-    text: "Lets a team collect, check, tally and publish election results independently, from phones at each polling station. In early development, so not ready for a real election yet.",
+    text: "Free and open source vote tabulation software, to independently collect, validate, tally and distribute election results. In early development.",
     picture: "images/vhota.jpg",
     alt: "Checking a polling station’s typed figures against the photo of its form",
-    code: "https://github.com/Vhota/tally-web",
+    links: {
+      "Code": "https://github.com/Vhota/tally-web",
+    },
   },
   {
-    name: "Typing project",
-    kind: "Coming next",
+    name: "AgentControl",
+    text: "Tools for keeping AI agents under human control. The first, AgentRevoke, takes a permission away mid-task and checks whether the agent stops.",
+    picture: "images/agentcontrol.jpg",
+    alt: "A terminal showing an AI agent’s permission to send email being revoked, and its next attempt blocked",
+    links: {
+      "About": "https://bit.ac.zw/zasel/agentcontrol",
+      "Code": "https://github.com/bikitainstitute/zasel-agentcontrol",
+    },
   },
 ];
 
@@ -55,8 +72,6 @@ const PROJECTS = [
 // "link" can be left out of any entry.
 
 const CV = {
-  about: "Lecturer, researcher and entrepreneur with over a decade of experience building and scaling ventures across pharmaceutical manufacturing, education, business compliance, travel and digital media.",
-
   work: [
     {
       what: "Lecturer",
@@ -68,7 +83,6 @@ const CV = {
         "Developing curricula, learning materials and assessments for BIT courses.",
         "Teaching the Global Digital Literacy Certification (GDLC) course.",
         "Developing partnerships with international awarding bodies and coordinating institutional and programme accreditation.",
-        "Leading the establishment of the Zimbabwe AI Safety Evaluation Lab (ZASEL), an independent AI safety research lab hosted at BIT.",
       ],
     },
     {
@@ -119,22 +133,5 @@ const CV = {
     { name: "Technical", text: "JavaScript, C, Bootstrap, SQLite, Arduino and Raspberry Pi" },
     { name: "Business", text: "Product strategy, Scrum, team leadership and business development" },
     { name: "Marketing", text: "SEO, PPC, Amazon Seller Central, copywriting and sales" },
-  ],
-
-  research: [
-    "AI and the future of work in Africa",
-    "Catastrophic risks of AI",
-    "AI’s impact on income inequality in Africa",
-    "Rogue AI agent behaviour",
-    "Careers resistant to AI automation",
-    "UBI and AI job displacement",
-    "Technology entrepreneurship",
-    "AI-powered drug discovery",
-  ],
-
-  contact: [
-    { name: "LinkedIn", link: "https://www.linkedin.com/in/gregkawere/" },
-    { name: "GitHub", link: "https://github.com/gregkawere" },
-    { name: "X", link: "https://x.com/gregkawere" },
   ],
 };
