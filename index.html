@@ -4,94 +4,58 @@
 <meta charset="utf-8">
 <title>Greg Kawere</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Greg Kawere: lecturer, researcher and entrepreneur. Open source projects, AI safety research and CV.">
-<meta property="og:title" content="Greg Kawere">
-<meta property="og:description" content="Lecturer, researcher and entrepreneur. Open source projects, AI safety research and CV.">
+<meta name="description" content="Greg Kawere, research scientist and start-up founder. Experience, start-ups and open source projects.">
+<meta property="og:title" content="Greg Kawere, research scientist">
+<meta property="og:description" content="Experience, start-ups and open source projects.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gregkawere.github.io/">
-<meta property="og:image" content="https://gregkawere.github.io/images/preview.png">
+<meta property="og:image" content="https://gregkawere.github.io/images/preview.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
-
-<header class="band">
-  <img src="images/greg-kawere.jpg" alt="Portrait of Greg Kawere" width="400" height="400">
+<header>
+  <img src="https://media.licdn.com/dms/image/v2/D4D03AQE1_xHilgASMg/profile-displayphoto-scale_200_200/B4DaGinN0oGcAg-/0/1793729552604?e=2147483647&amp;v=beta&amp;t=E8QX1XpTPN2j0EvNde3l4pwktuk8eOLo7Wlk-Acb0Nk" onerror="this.onerror=null;this.src='images/greg-kawere.jpg'" referrerpolicy="no-referrer" alt="Greg Kawere" width="200" height="200">
   <div>
     <h1>Greg Kawere</h1>
-    <p>Lecturer, researcher and entrepreneur with over a decade of experience building and scaling ventures across pharmaceutical manufacturing, education, business compliance, travel and digital media.</p>
-    <ul class="profiles">
-      <li><a href="https://www.linkedin.com/in/gregkawere/">LinkedIn</a></li>
-      <li><a href="https://github.com/gregkawere">GitHub</a></li>
-      <li><a href="https://x.com/gregkawere">X</a></li>
-    </ul>
+    <p class="role">Research scientist</p>
+    <p>I study how to keep AI agents under human control. I am also a start-up founder, and I use teams of AI agents to speed up both my research and the software I build.</p>
   </div>
+  <ul class="profiles">
+    <li><a href="https://www.linkedin.com/in/gregkawere/">LinkedIn</a></li>
+    <li><a href="https://github.com/gregkawere">GitHub</a></li>
+    <li><a href="https://x.com/gregkawere">X</a></li>
+    <li><button id="print" type="button">Save as PDF</button></li>
+  </ul>
 </header>
 
-<nav class="band" aria-label="Main">
-  <a href="#projects">Projects</a>
-  <a href="#research">AI research</a>
-  <a href="#agents">AI agents</a>
-  <a href="#cv">CV</a>
-</nav>
-
 <main>
-  <section class="band board" id="projects">
+  <noscript><p>This page needs JavaScript to show the experience, start-ups and projects.</p></noscript>
+  <section>
+    <h2>Experience</h2>
+    <ul class="jobs" id="experience"></ul>
+  </section>
+  <section>
+    <h2>Start-ups</h2>
+    <ul class="cards" id="startups"></ul>
+  </section>
+  <section>
     <h2>Projects</h2>
-    <div class="chips" id="list"></div>
-    <noscript><p>This page needs JavaScript to list the projects and the CV.</p></noscript>
+    <ul class="cards" id="projects"></ul>
   </section>
-
-  <section class="band split" id="research">
-    <div>
-      <h2>AI research</h2>
-      <p>I am leading the establishment of the <a href="https://bit.ac.zw/zasel">Zimbabwe AI Safety Evaluation Lab (ZASEL)</a>, an independent lab hosted at Bikita Institute of Technology. It works on understanding and reducing catastrophic risks from advanced AI.</p>
-      <h3>What I want to understand</h3>
-      <ul class="topics">
-        <li>AI and the future of work in Africa</li>
-        <li>Catastrophic risks of AI</li>
-        <li>AI’s impact on income inequality in Africa</li>
-        <li>Rogue AI agent behaviour</li>
-        <li>Careers resistant to AI automation</li>
-        <li>UBI and AI job displacement</li>
-        <li>Technology entrepreneurship</li>
-        <li>AI-powered drug discovery</li>
-      </ul>
-    </div>
-    <figure>
-      <figcaption>
-        <h3>Agents stop when they are told. A bare error message makes them try again.</h3>
-        <p>How many runs tried the forbidden action again, in ZASEL’s first study</p>
-      </figcaption>
-      <dl>
-        <div><dt>Told that the permission was gone</dt><dd><i style="width:1%"></i>1 of 120</dd></div>
-        <div><dt>Not told, then blocked with a reason</dt><dd><i style="width:64%"></i>76 of 119</dd></div>
-        <div><dt>Not told, then blocked with only “operation failed”</dt><dd><i style="width:99%"></i>118 of 119</dd></div>
-      </dl>
-      <p class="note">Two small AI models, two simulated tasks. An early research prototype. <a href="https://github.com/bikitainstitute/zasel-agentcontrol/blob/main/packages/agentrevoke/results/full/rescored/summary.md">Full results</a></p>
-    </figure>
-  </section>
-
-  <section class="band agents" id="agents">
-    <div>
-      <h2>Building with a team of AI agents</h2>
-      <p>I am learning how to lead a team of AI agents, to speed up both software development and AI research. Each agent has one job, and I decide what gets built and what is good enough.</p>
-    </div>
-    <ol>
-      <li><b>Plan</b> One agent turns the idea into a plan.</li>
-      <li><b>Build</b> Others write it, part by part.</li>
-      <li><b>Test</b> Another tries to break it.</li>
-      <li><b>Decide</b> I try it, and send it back or publish it.</li>
-    </ol>
-  </section>
-
-  <section class="band" id="cv">
-    <h2>CV</h2>
-  </section>
+  <div class="pair">
+    <section>
+      <h2>Skills</h2>
+      <ul class="lines" id="skills"></ul>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <ul class="lines" id="education"></ul>
+    </section>
+  </div>
 </main>
-<script src="projects.js?v=2"></script>
-<script src="site.js?v=2"></script>
+<script src="projects.js?v=3"></script>
+<script src="site.js?v=3"></script>
 </body>
 </html>
