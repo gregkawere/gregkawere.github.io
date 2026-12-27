@@ -55,8 +55,8 @@ const EXPERIENCE = [
 const STARTUPS = [
   { name: "Pima AI", text: "AI-powered online primary school", link: "https://pimaai.tech", icon: "icons/pima.png" },
   { name: "Vafey", text: "AI-powered coding education", link: "https://vafey.com", icon: "icons/vafey.png" },
-  { name: "Dipitse Labs", text: "Health supplement manufacturer", link: "https://dipitse.com" },
-  { name: "Dipitse AI", text: "AI-powered medicinal plant discovery", link: "http://dipitseai.com" },
+  { name: "Dipitse Labs", text: "Health supplement manufacturer", link: "https://dipitse.com", icon: "icons/dipitse.png" },
+  { name: "Dipitse AI", text: "AI-powered medicinal plant discovery", link: "https://dipitseai.com", icon: "icons/dipitse.png" },
   { name: "Yiiza", text: "Business compliance platform", link: "http://yiiza.com", icon: "icons/yiiza.png" },
   { name: "Povo News", text: "Digital news and media", link: "https://povonews.com", icon: "icons/povo-news.png" },
   { name: "Jusa Pay", text: "Digital payments", link: "https://web.archive.org/web/20211221211737/https://www.jusapay.com/" },
