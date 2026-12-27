@@ -1,0 +1,103 @@
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2)}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2)}
+
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#1a0f0d);
+  --ink:light-dark(#1b1210,#f8ece8);
+  --soft:light-dark(#66534e,#c9b1aa);
+  --rule:light-dark(#e6d9d5,#46302b);
+  --red:light-dark(#b9281a,#8f1d12);       /* the circuit board */
+  --track:light-dark(#d0483a,#ab3325);     /* copper under the red */
+  --link:light-dark(#a82215,#ff9d8d);
+  --gold:#f0c674;
+  --chip:#17110f;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,72px)}
+h2{font-size:clamp(32px,4vw,44px);margin-bottom:28px}
+h3{font-size:28px}
+h4{font-size:18px;margin:0}
+p{margin:0;max-width:65ch}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.band{padding:clamp(40px,6vw,80px) max(20px,calc((100vw - 1200px)/2))}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:2;background:#fff;color:#000;padding:12px}
+.lead{font-size:20px;line-height:1.45;max-width:34em}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:4px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.btn:hover{text-decoration:underline}
+.btn.line{background:none;color:var(--ink)}
+
+/* Top: the circuit board */
+.hero{background:var(--red);color:#fff;padding-top:12px}
+.hero a:not(.btn,.chip){color:#fff}
+.hero .btn{background:#fff;border-color:#fff;color:#1b1210}
+nav{display:flex;gap:28px;margin-bottom:clamp(28px,5vw,64px)}
+nav a{padding:12px 0;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.split>div:first-child{display:grid;gap:22px}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 88px;padding:36px 28px;position:relative;isolation:isolate}
+/* the bus down the middle */
+.board::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:52px;margin-left:-26px;
+  background:repeating-linear-gradient(90deg,var(--track) 0 4px,transparent 4px 12px)}
+.chip{position:relative;display:grid;align-content:center;gap:4px;min-height:112px;padding:16px 18px;background:var(--chip);color:#fff;border-radius:3px;text-decoration:none;box-shadow:0 6px 0 #0003}
+.chip b{font:700 23px/1.1 "Barlow Semi Condensed",Barlow,sans-serif}
+.chip span{font-size:15px;color:#e2d2cd}
+/* gold legs above and below */
+.chip::before{content:"";position:absolute;z-index:-1;inset:-11px 14px;
+  background:linear-gradient(90deg,transparent 6px,var(--gold) 6px 14px,transparent 14px) 0 0/20px 100% round}
+/* tracks from each chip to the bus */
+.chip::after{content:"";position:absolute;z-index:-2;top:36px;height:40px;width:70px;left:100%;
+  background:repeating-linear-gradient(var(--track) 0 4px,transparent 4px 12px)}
+.chip:nth-child(even)::after{left:auto;right:100%}
+.chip:not(.empty):hover b{text-decoration:underline}
+.chip.empty{background:var(--red);outline:2px dashed #fff;outline-offset:-2px;box-shadow:none}
+.chip.empty span{color:#fff}
+
+/* Projects */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 40px}
+article{display:flex;flex-direction:column;gap:10px}
+article img{width:100%;border:1px solid var(--rule);border-radius:4px;margin-bottom:8px}
+.kind,.when{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:10px}
+
+/* CV */
+.cv{border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:16px 40px;padding:28px 0;border-top:1px solid var(--rule)}
+.cv>.lead{margin-bottom:36px}
+.cv ul{display:grid;gap:14px 40px;margin:0;padding:0;list-style:none}
+.cv .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cv .inline{display:flex;flex-wrap:wrap}
+.cv .jobs{gap:30px}
+.jobs li{display:grid;grid-template-columns:12em minmax(0,1fr);gap:4px 24px}
+.jobs div{display:grid;gap:6px}
+.cv li a{overflow-wrap:anywhere}
+
+footer{background:var(--chip);color:#fff;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-weight:600}
+footer.band{padding-block:32px}
+footer a{color:#fff;margin-right:24px}
+
+@media(max-width:860px){
+  .split{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+  .grid,.row,.jobs li,.cv .two{grid-template-columns:minmax(0,1fr)}
+  .board{gap:36px 40px;padding:20px 0}
+  .board::before{width:28px;margin-left:-14px}
+  .chip{padding:12px;min-height:100px}
+  .chip b{font-size:20px}
+  .chip::after{width:32px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.board,nav,#projects img,.btn{display:none}.hero,footer{background:none;color:#000}.row,article{break-inside:avoid}}
