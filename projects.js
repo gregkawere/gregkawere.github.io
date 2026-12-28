@@ -66,6 +66,7 @@ const STARTUPS = [
 const PROJECTS = [
   { name: "AgentControl", text: "Tools that keep AI agents under human control", link: "https://bit.ac.zw/zasel/agentcontrol", code: "https://github.com/bikitainstitute/zasel-agentcontrol", icon: "icons/agentcontrol.svg" },
   { name: "Vhota", text: "Free and open source vote tabulation software", link: "https://github.com/Vhota/tally-web", icon: "icons/vhota.png" },
+  { name: "Zim Highway Code", text: "Practice for Zimbabwe’s provisional licence test", link: "https://gregkawere.github.io/zim-highway-code/", code: "https://github.com/gregkawere/zim-highway-code", icon: "icons/zim-highway-code.png" },
   { name: "Switch On", text: "Learn to use a computer, from the power button", link: "https://gregkawere.github.io/switch-on/", code: "https://github.com/gregkawere/switch-on", icon: "icons/switch-on.png" },
   { name: "CPU for Kids", text: "Build a working CPU, starting with one switch", link: "https://gregkawere.github.io/cpu-for-kids/", code: "https://github.com/gregkawere/cpu-for-kids", icon: "icons/cpu-for-kids.svg" },
   { name: "BIT Typing Game", text: "Learn the keyboard in 50 lessons", link: "https://gregkawere.github.io/bit-typing-game/play/", code: "https://github.com/gregkawere/bit-typing-game", icon: "icons/typing-game.png" },
